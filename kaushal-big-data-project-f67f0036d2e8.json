@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "kaushal-big-data-project",
+  "private_key_id": "f67f0036d2e8e889aa936d80c2f2382bc66eb8a1",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDUbS3FKm1+eWa4\n66LWnwjstEKaHaiBDBp2zaTHn9FyJBnM6lonKaZu1EUyIr8lksZYN+/I6eIZtHlA\n9ruzDEDmbteNdnAMpJhutAE/NGaezilWW4gkcnVvM4MaAkw56HWTr13p6hg9i8Yl\ntcM8MBO++XeuQO1LhDeGb0vDe+3r7JvPsqNsdEehgsMbwEQ2yC3hwgyb5/PNDWmb\nKxRt9B1L9sAowjxNfTWVyF6Y99sFY/AvFPGWahYYoZUdf4N8ZcOGesDiG8aDYBBG\nyAWyugyRPKePtgo+WuAduSgR938euc0nfjyHcct8q3YKfmIgPoS6VQIrpz2LXU3o\nrRiDkHnpAgMBAAECggEAFIKPccL9RsHX+Nt0zH4XHCucu/PzH1/uH4cOyuC+azkw\nbd2OuMtHsNm5Q0mhj7In3mqq3IjgdhTmbtmjw8+CEKhREu0wN7hIqMpOeIN0XmQ6\nD4bPkp1Og18Y4GZVD8jxrpcMXUJnTBdLxBD++be2oFtxLReYZxCBVUSNBHcvFfaE\nXT9OtEn1pNOhaHF0T02VxRaHAmdGhFHKiNwDVeiELvnVa/BA/ERs5cxAeairr7Ts\nO9vtmjQZ9mBpR6zhwfMQiYZiyaAG75LS8HuSF49zfch4qX96GeNRhwrCgqHb+56U\n6lGd1yTwprQ45z+c13lwnSSyv+OvF+kbhWFlLHZjtQKBgQDr0nsMm/i3CCJ8APqW\nD+3mggVpytrcn7oFATpo/20XP/lEA30U4pCLZzJ/WFqdfcfqU6odPq7k1feC7hoM\nG+vX6IEzSo+9zubcJT8PvmpYyvsM4QFmCf5GmhDacbe5pFoqcRKBH7Z1zLB0XUc3\nUafrwLKhehh/cB7SRW2aDIYvKwKBgQDmmjtFzu6S9EylgHlLIr5mm1GAUqaySwW8\nBEDLScxZo3mUBksChsvfzkcTyHNFr9OIWqKkTRbm/RAQbbGoInnYxGKl/Lzzeye+\nEHfnrl2hhMxGD4OjDpWrBId04XAQ4muW3NVtSruZZnmLthF4jH8n358Ctu8xgcSi\nnmWDz6VROwKBgQCumNW1zjzk9sbhXLArLnwK8DUl0KUeN7w4PGKMnqCcWCcrbhHL\nxrsSG0PN+RKODDRZj7whjulaT/jDHZp3YKzK3D/cQ9YMyAUw9Pqto2OFfjNFo8mv\nTLLQfvz/XraSYdbIGZODuoES0ovKe81gbbqP18npuEYvBEotkG3HYoJupQKBgQDY\n5bRegrZvTo1RFbgAbdt8kxZjhln4VQw9vhpbmzw0C8js68Zdx/+2sES2XNHfd/OU\nyvszYrbp6JjVeveg11yYAI9w5Hms4eeNo9vD9INoyomAVFNSaQNpaccmrmxD1VOx\nAGFWfPZa4MHuIP/pzOxEyta7LOlqPU6ATk/ZXNN3xQKBgDLFC7dfoycdFo3/bCFD\ny8jy7992P5ygR6orI1j+GivE5wbzcNHNtrYyvq6kFGkL0qXM5g7krwJ701CiJHK1\nPyFbN8mjIM8U72Tp+KBCQitfRwvD6vlwWMv2SCm84c8giAjQu+v6htOcLzETuW5g\n8p7HzM8kpmUOsEdGsHRYu359\n-----END PRIVATE KEY-----\n",
+  "client_email": "big-table@kaushal-big-data-project.iam.gserviceaccount.com",
+  "client_id": "105229426402043059762",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/big-table%40kaushal-big-data-project.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
